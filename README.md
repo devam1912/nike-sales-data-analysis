@@ -60,27 +60,31 @@ Nike-Sales-Data-Analysis/
 
 ## Key Findings
 
-*(Fill this in after completing your analysis)*
+Based on the [summary report](file:///c:/Users/Admin/Desktop/Projects/Data%20Analysis/outputs/reports/summary_report.md) generated from the analysis:
 
-- 
-- 
-- 
+- **Sales Performance**: Total revenue reached **₹678,466.60** across 2,386 valid orders, with **77.2%** of orders being profitable.
+- **Top Product Line**: **Running** products outperformed all others, delivering an outstanding ROI of **+874.41%**. By contrast, the **Training** line had the lowest ROI (+366.39%) and the highest return rates.
+- **Regional Demand**: **Kolkata** is the top-performing region by overall revenue.
+- **Channel Profitability**: While the **Online** channel drives the highest volume and revenue, the **Retail** channel maintains a higher average profitability per transaction.
+- **Data Integrity**: Successfully resolved major issues including 3 inconsistent date formats, negative units sold, outlier/invalid discounts, duplicate order entries, and identified a pipeline issue causing 2,227 zero-revenue records.
 
 ---
 
 ## How to Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Nike-Sales-Data-Analysis.git
-cd Nike-Sales-Data-Analysis
+git clone https://github.com/devam1912/nike-sales-data-analysis.git
+cd nike-sales-data-analysis
 pip install -r requirements.txt
-jupyter notebook
+python run_all.py
 ```
 
-Open notebooks in order starting from `01_data_cleaning.ipynb`.
+Open notebooks in the `notebooks/` directory in sequence, or run `python run_all.py` to run the entire pipeline and generate outputs.
 
 ---
 
 ## Dataset
 
-Source: [Kaggle / your source here]
+- **Source**: A simulated, intentionally messy Nike Sales dataset representing 2,500 orders across major Indian cities (2023–2025).
+- **Purpose**: Designed to test end-to-end data cleaning pipelines and exploratory data analysis techniques.
+
